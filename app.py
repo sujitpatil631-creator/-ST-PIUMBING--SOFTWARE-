@@ -242,6 +242,7 @@ def reports():
     return page(f"<div class='card'><h2>Sales Reports</h2><h3>Total Bills: {len(bills)}</h3><h3>Total Sales: Rs. {total:,.2f}</h3><h3>Received: Rs. {received:,.2f}</h3><h3>Balance Due: Rs. {due:,.2f}</h3></div>")
 
 
-if __name__=='__main__':
-    setup()
-    app.run(host='0.0.0.0',port=5000,debug=False)
+setup()
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000, debug=False)
